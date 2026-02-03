@@ -1,0 +1,23 @@
+# created by virtualenv automatically
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.venv1/
+env/
+
+# PyCharm IDE files
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Optional: log files
+*.log
+
+
